@@ -1,5 +1,3 @@
----
-
 # In depth
 
 ## Virtual WebUSB device
