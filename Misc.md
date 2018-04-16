@@ -155,6 +155,17 @@ navigator.usb.requestDevice({
 
 ---
 
+### USB Descriptors
+
+TK usb_descriptors.png
+![USB Descriptors](images/usb_descriptors.png)
+
+https://wicg.github.io/webusb/#appendix-descriptors
+
+USB devices identify themselves to the host by providing a set of binary structures known as descriptors. The first one read by the host is the device descriptor which contains basic information such as the vendor and product IDs assigned by the USB-IF and the manufacturer.
+
+---
+
 ## WebUSB
 
 ### Browser Support
