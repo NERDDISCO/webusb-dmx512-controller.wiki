@@ -168,15 +168,3 @@ navigator.usb.requestDevice({
 #### Chrome 63+
 
 * Native support for WebUSB
-
-
----
-
-## Random
-
-* Sketch
-  * One with many prints
-  * One for "production"
-* WebUSB code for the browser
-* A way to use the code locally
-* Get the latest library from github/webusb/arduino
